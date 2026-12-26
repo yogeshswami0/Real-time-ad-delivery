@@ -1,0 +1,3075 @@
+{
+  "campaigns": [
+    {
+      "id": "cmp-001",
+      "advertiser": "Summit Gaming",
+      "name": "Summit Gaming - gaming #1",
+      "category": "gaming",
+      "dailyBudget": 50.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": [
+          "18-24",
+          "35-44",
+          "45-54",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-001-a",
+          "title": "Play free tonight",
+          "bidCpc": 0.27
+        },
+        {
+          "id": "ad-001-b",
+          "title": "New season is live",
+          "bidCpc": 0.97
+        }
+      ]
+    },
+    {
+      "id": "cmp-002",
+      "advertiser": "Blue Harbor Retail",
+      "name": "Blue Harbor Retail - retail #2",
+      "category": "retail",
+      "dailyBudget": 25.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "tablet"
+        ],
+        "countries": [
+          "GB",
+          "IN"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-002-a",
+          "title": "Spring sale: 30% off",
+          "bidCpc": 0.81
+        },
+        {
+          "id": "ad-002-b",
+          "title": "Free shipping today",
+          "bidCpc": 1.61
+        }
+      ]
+    },
+    {
+      "id": "cmp-003",
+      "advertiser": "Pixel Finance",
+      "name": "Pixel Finance - finance #3",
+      "category": "finance",
+      "dailyBudget": 25.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": [
+          "18-24",
+          "25-34",
+          "35-44",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-003-a",
+          "title": "Zero-fee checking",
+          "bidCpc": 0.8
+        },
+        {
+          "id": "ad-003-b",
+          "title": "Invest from $1",
+          "bidCpc": 2.34
+        }
+      ]
+    },
+    {
+      "id": "cmp-004",
+      "advertiser": "Redwood Travel",
+      "name": "Redwood Travel - travel #4",
+      "category": "travel",
+      "dailyBudget": 25.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "desktop"
+        ],
+        "countries": [
+          "DE",
+          "FR"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "45-54"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-004-a",
+          "title": "Weekend getaways",
+          "bidCpc": 0.55
+        },
+        {
+          "id": "ad-004-b",
+          "title": "Flights from $99",
+          "bidCpc": 2.78
+        }
+      ]
+    },
+    {
+      "id": "cmp-005",
+      "advertiser": "Cobalt News",
+      "name": "Cobalt News - news #5",
+      "category": "news",
+      "dailyBudget": 50.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-005-a",
+          "title": "Breaking stories, ad-free",
+          "bidCpc": 1.47
+        },
+        {
+          "id": "ad-005-b",
+          "title": "Your morning briefing",
+          "bidCpc": 2.54
+        }
+      ]
+    },
+    {
+      "id": "cmp-006",
+      "advertiser": "Blue Harbor Food",
+      "name": "Blue Harbor Food - food #6",
+      "category": "food",
+      "dailyBudget": 1000.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "DE",
+          "JP",
+          "IN",
+          "AU"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "25-34"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-006-a",
+          "title": "Dinner in 20 minutes",
+          "bidCpc": 1.91
+        },
+        {
+          "id": "ad-006-b",
+          "title": "First delivery free",
+          "bidCpc": 0.68
+        }
+      ]
+    },
+    {
+      "id": "cmp-007",
+      "advertiser": "Maple Fitness",
+      "name": "Maple Fitness - fitness #7",
+      "category": "fitness",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "tablet"
+        ],
+        "countries": [],
+        "ageBuckets": [
+          "18-24",
+          "25-34",
+          "35-44"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-007-a",
+          "title": "30-day workout plan",
+          "bidCpc": 1.32
+        },
+        {
+          "id": "ad-007-b",
+          "title": "Track every run",
+          "bidCpc": 0.39
+        }
+      ]
+    },
+    {
+      "id": "cmp-008",
+      "advertiser": "Lumen Education",
+      "name": "Lumen Education - education #8",
+      "category": "education",
+      "dailyBudget": 1000.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "tablet"
+        ],
+        "countries": [
+          "CA",
+          "BR",
+          "AU"
+        ],
+        "ageBuckets": [
+          "25-34",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-008-a",
+          "title": "Learn a language",
+          "bidCpc": 2.29
+        },
+        {
+          "id": "ad-008-b",
+          "title": "Code in 10 minutes a day",
+          "bidCpc": 1.71
+        }
+      ]
+    },
+    {
+      "id": "cmp-009",
+      "advertiser": "Vertex Entertainment",
+      "name": "Vertex Entertainment - entertainment #9",
+      "category": "entertainment",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "desktop"
+        ],
+        "countries": [
+          "FR",
+          "AU"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "25-34",
+          "35-44"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-009-a",
+          "title": "Stream the new series",
+          "bidCpc": 1.87
+        },
+        {
+          "id": "ad-009-b",
+          "title": "Live concerts near you",
+          "bidCpc": 1.28
+        }
+      ]
+    },
+    {
+      "id": "cmp-010",
+      "advertiser": "Evergreen Auto",
+      "name": "Evergreen Auto - auto #10",
+      "category": "auto",
+      "dailyBudget": 1000.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "CA",
+          "FR",
+          "AU"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "25-34",
+          "45-54",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-010-a",
+          "title": "Test drive this week",
+          "bidCpc": 1.47
+        },
+        {
+          "id": "ad-010-b",
+          "title": "Compare car insurance",
+          "bidCpc": 2.87
+        }
+      ]
+    },
+    {
+      "id": "cmp-011",
+      "advertiser": "Evergreen Gaming",
+      "name": "Evergreen Gaming - gaming #11",
+      "category": "gaming",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "tablet"
+        ],
+        "countries": [],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-011-a",
+          "title": "Play free tonight",
+          "bidCpc": 1.71
+        },
+        {
+          "id": "ad-011-b",
+          "title": "New season is live",
+          "bidCpc": 2.38
+        }
+      ]
+    },
+    {
+      "id": "cmp-012",
+      "advertiser": "Sierra Retail",
+      "name": "Sierra Retail - retail #12",
+      "category": "retail",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [
+          "desktop"
+        ],
+        "countries": [
+          "GB",
+          "AU"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-012-a",
+          "title": "Spring sale: 30% off",
+          "bidCpc": 0.87
+        },
+        {
+          "id": "ad-012-b",
+          "title": "Free shipping today",
+          "bidCpc": 0.87
+        }
+      ]
+    },
+    {
+      "id": "cmp-013",
+      "advertiser": "Juniper Finance",
+      "name": "Juniper Finance - finance #13",
+      "category": "finance",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "desktop"
+        ],
+        "countries": [
+          "US",
+          "CA",
+          "JP",
+          "BR",
+          "AU"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-013-a",
+          "title": "Zero-fee checking",
+          "bidCpc": 2.85
+        },
+        {
+          "id": "ad-013-b",
+          "title": "Invest from $1",
+          "bidCpc": 0.66
+        }
+      ]
+    },
+    {
+      "id": "cmp-014",
+      "advertiser": "Maple Travel",
+      "name": "Maple Travel - travel #14",
+      "category": "travel",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": [
+          "18-24",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-014-a",
+          "title": "Weekend getaways",
+          "bidCpc": 0.26
+        },
+        {
+          "id": "ad-014-b",
+          "title": "Flights from $99",
+          "bidCpc": 1.75
+        }
+      ]
+    },
+    {
+      "id": "cmp-015",
+      "advertiser": "Maple News",
+      "name": "Maple News - news #15",
+      "category": "news",
+      "dailyBudget": 1000.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "DE",
+          "JP",
+          "IN",
+          "BR",
+          "AU",
+          "MX"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-015-a",
+          "title": "Breaking stories, ad-free",
+          "bidCpc": 0.4
+        },
+        {
+          "id": "ad-015-b",
+          "title": "Your morning briefing",
+          "bidCpc": 0.87
+        }
+      ]
+    },
+    {
+      "id": "cmp-016",
+      "advertiser": "Summit Food",
+      "name": "Summit Food - food #16",
+      "category": "food",
+      "dailyBudget": 250.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "US",
+          "IN"
+        ],
+        "ageBuckets": [
+          "25-34",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-016-a",
+          "title": "Dinner in 20 minutes",
+          "bidCpc": 2.05
+        },
+        {
+          "id": "ad-016-b",
+          "title": "First delivery free",
+          "bidCpc": 1.19
+        }
+      ]
+    },
+    {
+      "id": "cmp-017",
+      "advertiser": "Orbit Fitness",
+      "name": "Orbit Fitness - fitness #17",
+      "category": "fitness",
+      "dailyBudget": 50.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": [
+          "18-24",
+          "45-54",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-017-a",
+          "title": "30-day workout plan",
+          "bidCpc": 1.7
+        },
+        {
+          "id": "ad-017-b",
+          "title": "Track every run",
+          "bidCpc": 0.59
+        }
+      ]
+    },
+    {
+      "id": "cmp-018",
+      "advertiser": "Redwood Education",
+      "name": "Redwood Education - education #18",
+      "category": "education",
+      "dailyBudget": 50.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "US",
+          "GB",
+          "IN"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-018-a",
+          "title": "Learn a language",
+          "bidCpc": 2.54
+        },
+        {
+          "id": "ad-018-b",
+          "title": "Code in 10 minutes a day",
+          "bidCpc": 2.91
+        }
+      ]
+    },
+    {
+      "id": "cmp-019",
+      "advertiser": "Nimbus Entertainment",
+      "name": "Nimbus Entertainment - entertainment #19",
+      "category": "entertainment",
+      "dailyBudget": 250.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "US",
+          "CA",
+          "GB",
+          "DE",
+          "BR",
+          "AU"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "35-44",
+          "45-54",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-019-a",
+          "title": "Stream the new series",
+          "bidCpc": 0.94
+        },
+        {
+          "id": "ad-019-b",
+          "title": "Live concerts near you",
+          "bidCpc": 2.4
+        }
+      ]
+    },
+    {
+      "id": "cmp-020",
+      "advertiser": "Solstice Auto",
+      "name": "Solstice Auto - auto #20",
+      "category": "auto",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "CA",
+          "GB"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "25-34",
+          "35-44",
+          "45-54"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-020-a",
+          "title": "Test drive this week",
+          "bidCpc": 1.54
+        },
+        {
+          "id": "ad-020-b",
+          "title": "Compare car insurance",
+          "bidCpc": 2.77
+        }
+      ]
+    },
+    {
+      "id": "cmp-021",
+      "advertiser": "Solstice Gaming",
+      "name": "Solstice Gaming - gaming #21",
+      "category": "gaming",
+      "dailyBudget": 250.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "tablet"
+        ],
+        "countries": [
+          "CA",
+          "DE",
+          "FR",
+          "IN"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "35-44",
+          "45-54"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-021-a",
+          "title": "Play free tonight",
+          "bidCpc": 1.86
+        },
+        {
+          "id": "ad-021-b",
+          "title": "New season is live",
+          "bidCpc": 1.93
+        }
+      ]
+    },
+    {
+      "id": "cmp-022",
+      "advertiser": "Acme Retail",
+      "name": "Acme Retail - retail #22",
+      "category": "retail",
+      "dailyBudget": 25.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-022-a",
+          "title": "Spring sale: 30% off",
+          "bidCpc": 1.48
+        },
+        {
+          "id": "ad-022-b",
+          "title": "Free shipping today",
+          "bidCpc": 3.0
+        }
+      ]
+    },
+    {
+      "id": "cmp-023",
+      "advertiser": "Atlas Finance",
+      "name": "Atlas Finance - finance #23",
+      "category": "finance",
+      "dailyBudget": 100.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "US",
+          "GB",
+          "FR",
+          "JP",
+          "AU",
+          "MX"
+        ],
+        "ageBuckets": [
+          "25-34",
+          "35-44"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-023-a",
+          "title": "Zero-fee checking",
+          "bidCpc": 2.67
+        },
+        {
+          "id": "ad-023-b",
+          "title": "Invest from $1",
+          "bidCpc": 2.66
+        }
+      ]
+    },
+    {
+      "id": "cmp-024",
+      "advertiser": "Summit Travel",
+      "name": "Summit Travel - travel #24",
+      "category": "travel",
+      "dailyBudget": 50.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "GB",
+          "DE",
+          "FR",
+          "BR"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "45-54"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-024-a",
+          "title": "Weekend getaways",
+          "bidCpc": 2.69
+        },
+        {
+          "id": "ad-024-b",
+          "title": "Flights from $99",
+          "bidCpc": 2.28
+        }
+      ]
+    },
+    {
+      "id": "cmp-025",
+      "advertiser": "Cobalt News",
+      "name": "Cobalt News - news #25",
+      "category": "news",
+      "dailyBudget": 50.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "tablet"
+        ],
+        "countries": [
+          "US",
+          "CA",
+          "JP",
+          "AU",
+          "MX"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "35-44",
+          "45-54",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-025-a",
+          "title": "Breaking stories, ad-free",
+          "bidCpc": 0.32
+        },
+        {
+          "id": "ad-025-b",
+          "title": "Your morning briefing",
+          "bidCpc": 1.13
+        }
+      ]
+    },
+    {
+      "id": "cmp-026",
+      "advertiser": "Vertex Food",
+      "name": "Vertex Food - food #26",
+      "category": "food",
+      "dailyBudget": 25.0,
+      "targeting": {
+        "deviceTypes": [
+          "desktop"
+        ],
+        "countries": [],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-026-a",
+          "title": "Dinner in 20 minutes",
+          "bidCpc": 0.56
+        },
+        {
+          "id": "ad-026-b",
+          "title": "First delivery free",
+          "bidCpc": 1.06
+        }
+      ]
+    },
+    {
+      "id": "cmp-027",
+      "advertiser": "Redwood Fitness",
+      "name": "Redwood Fitness - fitness #27",
+      "category": "fitness",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone"
+        ],
+        "countries": [
+          "US",
+          "GB",
+          "IN"
+        ],
+        "ageBuckets": [
+          "25-34",
+          "45-54",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-027-a",
+          "title": "30-day workout plan",
+          "bidCpc": 2.68
+        },
+        {
+          "id": "ad-027-b",
+          "title": "Track every run",
+          "bidCpc": 1.34
+        }
+      ]
+    },
+    {
+      "id": "cmp-028",
+      "advertiser": "Evergreen Education",
+      "name": "Evergreen Education - education #28",
+      "category": "education",
+      "dailyBudget": 25.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone"
+        ],
+        "countries": [
+          "US",
+          "CA",
+          "DE",
+          "FR",
+          "JP"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "35-44",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-028-a",
+          "title": "Learn a language",
+          "bidCpc": 2.4
+        },
+        {
+          "id": "ad-028-b",
+          "title": "Code in 10 minutes a day",
+          "bidCpc": 0.5
+        }
+      ]
+    },
+    {
+      "id": "cmp-029",
+      "advertiser": "Cobalt Entertainment",
+      "name": "Cobalt Entertainment - entertainment #29",
+      "category": "entertainment",
+      "dailyBudget": 1000.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "desktop"
+        ],
+        "countries": [
+          "US",
+          "GB",
+          "FR",
+          "BR"
+        ],
+        "ageBuckets": [
+          "35-44",
+          "45-54",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-029-a",
+          "title": "Stream the new series",
+          "bidCpc": 1.18
+        },
+        {
+          "id": "ad-029-b",
+          "title": "Live concerts near you",
+          "bidCpc": 1.63
+        }
+      ]
+    },
+    {
+      "id": "cmp-030",
+      "advertiser": "Quartz Auto",
+      "name": "Quartz Auto - auto #30",
+      "category": "auto",
+      "dailyBudget": 50.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "AU",
+          "MX"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "25-34",
+          "35-44",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-030-a",
+          "title": "Test drive this week",
+          "bidCpc": 0.52
+        },
+        {
+          "id": "ad-030-b",
+          "title": "Compare car insurance",
+          "bidCpc": 2.72
+        }
+      ]
+    },
+    {
+      "id": "cmp-031",
+      "advertiser": "Maple Gaming",
+      "name": "Maple Gaming - gaming #31",
+      "category": "gaming",
+      "dailyBudget": 25.0,
+      "targeting": {
+        "deviceTypes": [
+          "tablet",
+          "desktop"
+        ],
+        "countries": [
+          "CA",
+          "GB",
+          "FR",
+          "IN"
+        ],
+        "ageBuckets": [
+          "25-34",
+          "35-44",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-031-a",
+          "title": "Play free tonight",
+          "bidCpc": 1.94
+        },
+        {
+          "id": "ad-031-b",
+          "title": "New season is live",
+          "bidCpc": 2.06
+        }
+      ]
+    },
+    {
+      "id": "cmp-032",
+      "advertiser": "Redwood Retail",
+      "name": "Redwood Retail - retail #32",
+      "category": "retail",
+      "dailyBudget": 50.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "JP",
+          "BR",
+          "AU",
+          "MX"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-032-a",
+          "title": "Spring sale: 30% off",
+          "bidCpc": 2.53
+        },
+        {
+          "id": "ad-032-b",
+          "title": "Free shipping today",
+          "bidCpc": 1.05
+        }
+      ]
+    },
+    {
+      "id": "cmp-033",
+      "advertiser": "Juniper Finance",
+      "name": "Juniper Finance - finance #33",
+      "category": "finance",
+      "dailyBudget": 1000.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": [
+          "18-24",
+          "35-44",
+          "45-54",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-033-a",
+          "title": "Zero-fee checking",
+          "bidCpc": 2.42
+        },
+        {
+          "id": "ad-033-b",
+          "title": "Invest from $1",
+          "bidCpc": 2.89
+        }
+      ]
+    },
+    {
+      "id": "cmp-034",
+      "advertiser": "Sierra Travel",
+      "name": "Sierra Travel - travel #34",
+      "category": "travel",
+      "dailyBudget": 25.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "CA",
+          "FR",
+          "JP",
+          "IN",
+          "BR",
+          "MX"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "45-54",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-034-a",
+          "title": "Weekend getaways",
+          "bidCpc": 0.83
+        },
+        {
+          "id": "ad-034-b",
+          "title": "Flights from $99",
+          "bidCpc": 0.76
+        }
+      ]
+    },
+    {
+      "id": "cmp-035",
+      "advertiser": "Pixel News",
+      "name": "Pixel News - news #35",
+      "category": "news",
+      "dailyBudget": 25.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone"
+        ],
+        "countries": [
+          "US",
+          "DE",
+          "IN",
+          "BR",
+          "AU",
+          "MX"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-035-a",
+          "title": "Breaking stories, ad-free",
+          "bidCpc": 2.04
+        },
+        {
+          "id": "ad-035-b",
+          "title": "Your morning briefing",
+          "bidCpc": 0.22
+        }
+      ]
+    },
+    {
+      "id": "cmp-036",
+      "advertiser": "Harbor Food",
+      "name": "Harbor Food - food #36",
+      "category": "food",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "FR",
+          "IN",
+          "BR",
+          "AU",
+          "MX"
+        ],
+        "ageBuckets": [
+          "45-54",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-036-a",
+          "title": "Dinner in 20 minutes",
+          "bidCpc": 2.07
+        },
+        {
+          "id": "ad-036-b",
+          "title": "First delivery free",
+          "bidCpc": 2.97
+        }
+      ]
+    },
+    {
+      "id": "cmp-037",
+      "advertiser": "Cobalt Fitness",
+      "name": "Cobalt Fitness - fitness #37",
+      "category": "fitness",
+      "dailyBudget": 100.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "desktop"
+        ],
+        "countries": [],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-037-a",
+          "title": "30-day workout plan",
+          "bidCpc": 2.3
+        },
+        {
+          "id": "ad-037-b",
+          "title": "Track every run",
+          "bidCpc": 2.55
+        }
+      ]
+    },
+    {
+      "id": "cmp-038",
+      "advertiser": "Sierra Education",
+      "name": "Sierra Education - education #38",
+      "category": "education",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-038-a",
+          "title": "Learn a language",
+          "bidCpc": 0.86
+        },
+        {
+          "id": "ad-038-b",
+          "title": "Code in 10 minutes a day",
+          "bidCpc": 1.14
+        }
+      ]
+    },
+    {
+      "id": "cmp-039",
+      "advertiser": "Pixel Entertainment",
+      "name": "Pixel Entertainment - entertainment #39",
+      "category": "entertainment",
+      "dailyBudget": 250.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "DE",
+          "IN"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-039-a",
+          "title": "Stream the new series",
+          "bidCpc": 2.18
+        },
+        {
+          "id": "ad-039-b",
+          "title": "Live concerts near you",
+          "bidCpc": 0.38
+        }
+      ]
+    },
+    {
+      "id": "cmp-040",
+      "advertiser": "Solstice Auto",
+      "name": "Solstice Auto - auto #40",
+      "category": "auto",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-040-a",
+          "title": "Test drive this week",
+          "bidCpc": 2.85
+        },
+        {
+          "id": "ad-040-b",
+          "title": "Compare car insurance",
+          "bidCpc": 0.25
+        }
+      ]
+    },
+    {
+      "id": "cmp-041",
+      "advertiser": "Nimbus Gaming",
+      "name": "Nimbus Gaming - gaming #41",
+      "category": "gaming",
+      "dailyBudget": 250.0,
+      "targeting": {
+        "deviceTypes": [
+          "tablet"
+        ],
+        "countries": [],
+        "ageBuckets": [
+          "35-44",
+          "45-54"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-041-a",
+          "title": "Play free tonight",
+          "bidCpc": 2.59
+        },
+        {
+          "id": "ad-041-b",
+          "title": "New season is live",
+          "bidCpc": 2.87
+        }
+      ]
+    },
+    {
+      "id": "cmp-042",
+      "advertiser": "Nimbus Retail",
+      "name": "Nimbus Retail - retail #42",
+      "category": "retail",
+      "dailyBudget": 50.0,
+      "targeting": {
+        "deviceTypes": [
+          "tablet"
+        ],
+        "countries": [
+          "CA",
+          "IN"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-042-a",
+          "title": "Spring sale: 30% off",
+          "bidCpc": 2.23
+        },
+        {
+          "id": "ad-042-b",
+          "title": "Free shipping today",
+          "bidCpc": 2.55
+        }
+      ]
+    },
+    {
+      "id": "cmp-043",
+      "advertiser": "Harbor Finance",
+      "name": "Harbor Finance - finance #43",
+      "category": "finance",
+      "dailyBudget": 100.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": [
+          "25-34",
+          "35-44",
+          "45-54"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-043-a",
+          "title": "Zero-fee checking",
+          "bidCpc": 0.71
+        },
+        {
+          "id": "ad-043-b",
+          "title": "Invest from $1",
+          "bidCpc": 0.93
+        }
+      ]
+    },
+    {
+      "id": "cmp-044",
+      "advertiser": "Blue Harbor Travel",
+      "name": "Blue Harbor Travel - travel #44",
+      "category": "travel",
+      "dailyBudget": 25.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "desktop"
+        ],
+        "countries": [
+          "US",
+          "DE"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-044-a",
+          "title": "Weekend getaways",
+          "bidCpc": 1.52
+        },
+        {
+          "id": "ad-044-b",
+          "title": "Flights from $99",
+          "bidCpc": 2.3
+        }
+      ]
+    },
+    {
+      "id": "cmp-045",
+      "advertiser": "Acme News",
+      "name": "Acme News - news #45",
+      "category": "news",
+      "dailyBudget": 250.0,
+      "targeting": {
+        "deviceTypes": [
+          "tablet"
+        ],
+        "countries": [
+          "CA",
+          "GB",
+          "BR",
+          "MX"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-045-a",
+          "title": "Breaking stories, ad-free",
+          "bidCpc": 1.94
+        },
+        {
+          "id": "ad-045-b",
+          "title": "Your morning briefing",
+          "bidCpc": 0.87
+        }
+      ]
+    },
+    {
+      "id": "cmp-046",
+      "advertiser": "Acme Food",
+      "name": "Acme Food - food #46",
+      "category": "food",
+      "dailyBudget": 250.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "DE",
+          "MX"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-046-a",
+          "title": "Dinner in 20 minutes",
+          "bidCpc": 2.8
+        },
+        {
+          "id": "ad-046-b",
+          "title": "First delivery free",
+          "bidCpc": 1.81
+        }
+      ]
+    },
+    {
+      "id": "cmp-047",
+      "advertiser": "Sierra Fitness",
+      "name": "Sierra Fitness - fitness #47",
+      "category": "fitness",
+      "dailyBudget": 25.0,
+      "targeting": {
+        "deviceTypes": [
+          "tablet"
+        ],
+        "countries": [
+          "US",
+          "CA",
+          "JP",
+          "AU"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "25-34",
+          "45-54"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-047-a",
+          "title": "30-day workout plan",
+          "bidCpc": 2.58
+        },
+        {
+          "id": "ad-047-b",
+          "title": "Track every run",
+          "bidCpc": 1.88
+        }
+      ]
+    },
+    {
+      "id": "cmp-048",
+      "advertiser": "Harbor Education",
+      "name": "Harbor Education - education #48",
+      "category": "education",
+      "dailyBudget": 1000.0,
+      "targeting": {
+        "deviceTypes": [
+          "tablet",
+          "desktop"
+        ],
+        "countries": [
+          "US",
+          "GB",
+          "DE",
+          "FR",
+          "JP",
+          "IN"
+        ],
+        "ageBuckets": [
+          "45-54",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-048-a",
+          "title": "Learn a language",
+          "bidCpc": 2.18
+        },
+        {
+          "id": "ad-048-b",
+          "title": "Code in 10 minutes a day",
+          "bidCpc": 1.42
+        }
+      ]
+    },
+    {
+      "id": "cmp-049",
+      "advertiser": "Maple Entertainment",
+      "name": "Maple Entertainment - entertainment #49",
+      "category": "entertainment",
+      "dailyBudget": 50.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-049-a",
+          "title": "Stream the new series",
+          "bidCpc": 0.28
+        },
+        {
+          "id": "ad-049-b",
+          "title": "Live concerts near you",
+          "bidCpc": 2.58
+        }
+      ]
+    },
+    {
+      "id": "cmp-050",
+      "advertiser": "Cobalt Auto",
+      "name": "Cobalt Auto - auto #50",
+      "category": "auto",
+      "dailyBudget": 100.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone"
+        ],
+        "countries": [],
+        "ageBuckets": [
+          "25-34",
+          "35-44",
+          "45-54",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-050-a",
+          "title": "Test drive this week",
+          "bidCpc": 2.66
+        },
+        {
+          "id": "ad-050-b",
+          "title": "Compare car insurance",
+          "bidCpc": 2.16
+        }
+      ]
+    },
+    {
+      "id": "cmp-051",
+      "advertiser": "Harbor Gaming",
+      "name": "Harbor Gaming - gaming #51",
+      "category": "gaming",
+      "dailyBudget": 50.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": [
+          "25-34",
+          "35-44",
+          "45-54"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-051-a",
+          "title": "Play free tonight",
+          "bidCpc": 2.42
+        },
+        {
+          "id": "ad-051-b",
+          "title": "New season is live",
+          "bidCpc": 0.46
+        }
+      ]
+    },
+    {
+      "id": "cmp-052",
+      "advertiser": "Redwood Retail",
+      "name": "Redwood Retail - retail #52",
+      "category": "retail",
+      "dailyBudget": 100.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": [
+          "18-24",
+          "25-34",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-052-a",
+          "title": "Spring sale: 30% off",
+          "bidCpc": 1.13
+        },
+        {
+          "id": "ad-052-b",
+          "title": "Free shipping today",
+          "bidCpc": 2.17
+        }
+      ]
+    },
+    {
+      "id": "cmp-053",
+      "advertiser": "Orbit Finance",
+      "name": "Orbit Finance - finance #53",
+      "category": "finance",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "desktop"
+        ],
+        "countries": [],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-053-a",
+          "title": "Zero-fee checking",
+          "bidCpc": 2.27
+        },
+        {
+          "id": "ad-053-b",
+          "title": "Invest from $1",
+          "bidCpc": 0.97
+        }
+      ]
+    },
+    {
+      "id": "cmp-054",
+      "advertiser": "Sierra Travel",
+      "name": "Sierra Travel - travel #54",
+      "category": "travel",
+      "dailyBudget": 100.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-054-a",
+          "title": "Weekend getaways",
+          "bidCpc": 0.24
+        },
+        {
+          "id": "ad-054-b",
+          "title": "Flights from $99",
+          "bidCpc": 1.7
+        }
+      ]
+    },
+    {
+      "id": "cmp-055",
+      "advertiser": "Pixel News",
+      "name": "Pixel News - news #55",
+      "category": "news",
+      "dailyBudget": 25.0,
+      "targeting": {
+        "deviceTypes": [
+          "tablet",
+          "desktop"
+        ],
+        "countries": [
+          "US",
+          "FR",
+          "BR"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-055-a",
+          "title": "Breaking stories, ad-free",
+          "bidCpc": 1.99
+        },
+        {
+          "id": "ad-055-b",
+          "title": "Your morning briefing",
+          "bidCpc": 2.31
+        }
+      ]
+    },
+    {
+      "id": "cmp-056",
+      "advertiser": "Blue Harbor Food",
+      "name": "Blue Harbor Food - food #56",
+      "category": "food",
+      "dailyBudget": 1000.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone"
+        ],
+        "countries": [
+          "CA",
+          "DE",
+          "FR",
+          "MX"
+        ],
+        "ageBuckets": [
+          "25-34",
+          "35-44",
+          "45-54",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-056-a",
+          "title": "Dinner in 20 minutes",
+          "bidCpc": 1.32
+        },
+        {
+          "id": "ad-056-b",
+          "title": "First delivery free",
+          "bidCpc": 0.41
+        }
+      ]
+    },
+    {
+      "id": "cmp-057",
+      "advertiser": "Harbor Fitness",
+      "name": "Harbor Fitness - fitness #57",
+      "category": "fitness",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "desktop"
+        ],
+        "countries": [
+          "DE",
+          "MX"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-057-a",
+          "title": "30-day workout plan",
+          "bidCpc": 2.74
+        },
+        {
+          "id": "ad-057-b",
+          "title": "Track every run",
+          "bidCpc": 1.03
+        }
+      ]
+    },
+    {
+      "id": "cmp-058",
+      "advertiser": "Blue Harbor Education",
+      "name": "Blue Harbor Education - education #58",
+      "category": "education",
+      "dailyBudget": 25.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "US",
+          "CA",
+          "GB",
+          "FR",
+          "JP",
+          "BR"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "25-34",
+          "45-54"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-058-a",
+          "title": "Learn a language",
+          "bidCpc": 0.64
+        },
+        {
+          "id": "ad-058-b",
+          "title": "Code in 10 minutes a day",
+          "bidCpc": 0.69
+        }
+      ]
+    },
+    {
+      "id": "cmp-059",
+      "advertiser": "Solstice Entertainment",
+      "name": "Solstice Entertainment - entertainment #59",
+      "category": "entertainment",
+      "dailyBudget": 250.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-059-a",
+          "title": "Stream the new series",
+          "bidCpc": 2.05
+        },
+        {
+          "id": "ad-059-b",
+          "title": "Live concerts near you",
+          "bidCpc": 2.81
+        }
+      ]
+    },
+    {
+      "id": "cmp-060",
+      "advertiser": "Cobalt Auto",
+      "name": "Cobalt Auto - auto #60",
+      "category": "auto",
+      "dailyBudget": 50.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "tablet"
+        ],
+        "countries": [
+          "DE",
+          "FR",
+          "IN",
+          "BR"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-060-a",
+          "title": "Test drive this week",
+          "bidCpc": 2.51
+        },
+        {
+          "id": "ad-060-b",
+          "title": "Compare car insurance",
+          "bidCpc": 0.4
+        }
+      ]
+    },
+    {
+      "id": "cmp-061",
+      "advertiser": "Northwind Gaming",
+      "name": "Northwind Gaming - gaming #61",
+      "category": "gaming",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": [
+          "18-24",
+          "25-34",
+          "35-44",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-061-a",
+          "title": "Play free tonight",
+          "bidCpc": 2.69
+        },
+        {
+          "id": "ad-061-b",
+          "title": "New season is live",
+          "bidCpc": 2.26
+        }
+      ]
+    },
+    {
+      "id": "cmp-062",
+      "advertiser": "Solstice Retail",
+      "name": "Solstice Retail - retail #62",
+      "category": "retail",
+      "dailyBudget": 250.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "tablet"
+        ],
+        "countries": [
+          "CA",
+          "GB",
+          "DE",
+          "BR",
+          "MX"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-062-a",
+          "title": "Spring sale: 30% off",
+          "bidCpc": 0.31
+        },
+        {
+          "id": "ad-062-b",
+          "title": "Free shipping today",
+          "bidCpc": 2.32
+        }
+      ]
+    },
+    {
+      "id": "cmp-063",
+      "advertiser": "Summit Finance",
+      "name": "Summit Finance - finance #63",
+      "category": "finance",
+      "dailyBudget": 1000.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "US",
+          "GB",
+          "BR",
+          "AU",
+          "MX"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-063-a",
+          "title": "Zero-fee checking",
+          "bidCpc": 2.6
+        },
+        {
+          "id": "ad-063-b",
+          "title": "Invest from $1",
+          "bidCpc": 1.12
+        }
+      ]
+    },
+    {
+      "id": "cmp-064",
+      "advertiser": "Summit Travel",
+      "name": "Summit Travel - travel #64",
+      "category": "travel",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [
+          "desktop"
+        ],
+        "countries": [
+          "US",
+          "GB",
+          "DE",
+          "FR",
+          "IN"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "45-54",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-064-a",
+          "title": "Weekend getaways",
+          "bidCpc": 2.92
+        },
+        {
+          "id": "ad-064-b",
+          "title": "Flights from $99",
+          "bidCpc": 1.33
+        }
+      ]
+    },
+    {
+      "id": "cmp-065",
+      "advertiser": "Cobalt News",
+      "name": "Cobalt News - news #65",
+      "category": "news",
+      "dailyBudget": 250.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "desktop"
+        ],
+        "countries": [
+          "US",
+          "GB",
+          "DE",
+          "FR",
+          "IN",
+          "BR"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "45-54"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-065-a",
+          "title": "Breaking stories, ad-free",
+          "bidCpc": 1.74
+        },
+        {
+          "id": "ad-065-b",
+          "title": "Your morning briefing",
+          "bidCpc": 2.8
+        }
+      ]
+    },
+    {
+      "id": "cmp-066",
+      "advertiser": "Summit Food",
+      "name": "Summit Food - food #66",
+      "category": "food",
+      "dailyBudget": 1000.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "DE",
+          "FR",
+          "BR",
+          "AU",
+          "MX"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-066-a",
+          "title": "Dinner in 20 minutes",
+          "bidCpc": 2.01
+        },
+        {
+          "id": "ad-066-b",
+          "title": "First delivery free",
+          "bidCpc": 0.63
+        }
+      ]
+    },
+    {
+      "id": "cmp-067",
+      "advertiser": "Orbit Fitness",
+      "name": "Orbit Fitness - fitness #67",
+      "category": "fitness",
+      "dailyBudget": 50.0,
+      "targeting": {
+        "deviceTypes": [
+          "tablet",
+          "desktop"
+        ],
+        "countries": [
+          "US",
+          "GB",
+          "FR",
+          "JP",
+          "BR",
+          "MX"
+        ],
+        "ageBuckets": [
+          "25-34",
+          "35-44",
+          "45-54",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-067-a",
+          "title": "30-day workout plan",
+          "bidCpc": 2.78
+        },
+        {
+          "id": "ad-067-b",
+          "title": "Track every run",
+          "bidCpc": 1.62
+        }
+      ]
+    },
+    {
+      "id": "cmp-068",
+      "advertiser": "Atlas Education",
+      "name": "Atlas Education - education #68",
+      "category": "education",
+      "dailyBudget": 250.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-068-a",
+          "title": "Learn a language",
+          "bidCpc": 1.13
+        },
+        {
+          "id": "ad-068-b",
+          "title": "Code in 10 minutes a day",
+          "bidCpc": 2.34
+        }
+      ]
+    },
+    {
+      "id": "cmp-069",
+      "advertiser": "Lumen Entertainment",
+      "name": "Lumen Entertainment - entertainment #69",
+      "category": "entertainment",
+      "dailyBudget": 250.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "US",
+          "CA",
+          "GB",
+          "IN",
+          "BR"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "25-34",
+          "35-44",
+          "45-54"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-069-a",
+          "title": "Stream the new series",
+          "bidCpc": 1.8
+        },
+        {
+          "id": "ad-069-b",
+          "title": "Live concerts near you",
+          "bidCpc": 0.85
+        }
+      ]
+    },
+    {
+      "id": "cmp-070",
+      "advertiser": "Quartz Auto",
+      "name": "Quartz Auto - auto #70",
+      "category": "auto",
+      "dailyBudget": 50.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "CA",
+          "FR",
+          "BR"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-070-a",
+          "title": "Test drive this week",
+          "bidCpc": 2.75
+        },
+        {
+          "id": "ad-070-b",
+          "title": "Compare car insurance",
+          "bidCpc": 0.24
+        }
+      ]
+    },
+    {
+      "id": "cmp-071",
+      "advertiser": "Nimbus Gaming",
+      "name": "Nimbus Gaming - gaming #71",
+      "category": "gaming",
+      "dailyBudget": 1000.0,
+      "targeting": {
+        "deviceTypes": [
+          "tablet",
+          "desktop"
+        ],
+        "countries": [
+          "CA",
+          "MX"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-071-a",
+          "title": "Play free tonight",
+          "bidCpc": 2.02
+        },
+        {
+          "id": "ad-071-b",
+          "title": "New season is live",
+          "bidCpc": 2.58
+        }
+      ]
+    },
+    {
+      "id": "cmp-072",
+      "advertiser": "Sierra Retail",
+      "name": "Sierra Retail - retail #72",
+      "category": "retail",
+      "dailyBudget": 250.0,
+      "targeting": {
+        "deviceTypes": [
+          "tablet"
+        ],
+        "countries": [],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-072-a",
+          "title": "Spring sale: 30% off",
+          "bidCpc": 2.99
+        },
+        {
+          "id": "ad-072-b",
+          "title": "Free shipping today",
+          "bidCpc": 2.29
+        }
+      ]
+    },
+    {
+      "id": "cmp-073",
+      "advertiser": "Acme Finance",
+      "name": "Acme Finance - finance #73",
+      "category": "finance",
+      "dailyBudget": 100.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "GB",
+          "IN",
+          "AU"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-073-a",
+          "title": "Zero-fee checking",
+          "bidCpc": 0.33
+        },
+        {
+          "id": "ad-073-b",
+          "title": "Invest from $1",
+          "bidCpc": 2.43
+        }
+      ]
+    },
+    {
+      "id": "cmp-074",
+      "advertiser": "Blue Harbor Travel",
+      "name": "Blue Harbor Travel - travel #74",
+      "category": "travel",
+      "dailyBudget": 1000.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "DE",
+          "FR",
+          "BR"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "25-34",
+          "45-54",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-074-a",
+          "title": "Weekend getaways",
+          "bidCpc": 1.91
+        },
+        {
+          "id": "ad-074-b",
+          "title": "Flights from $99",
+          "bidCpc": 1.27
+        }
+      ]
+    },
+    {
+      "id": "cmp-075",
+      "advertiser": "Blue Harbor News",
+      "name": "Blue Harbor News - news #75",
+      "category": "news",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "DE",
+          "FR",
+          "BR",
+          "MX"
+        ],
+        "ageBuckets": [
+          "25-34",
+          "45-54"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-075-a",
+          "title": "Breaking stories, ad-free",
+          "bidCpc": 1.44
+        },
+        {
+          "id": "ad-075-b",
+          "title": "Your morning briefing",
+          "bidCpc": 1.17
+        }
+      ]
+    },
+    {
+      "id": "cmp-076",
+      "advertiser": "Solstice Food",
+      "name": "Solstice Food - food #76",
+      "category": "food",
+      "dailyBudget": 1000.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "US",
+          "FR",
+          "JP",
+          "AU",
+          "MX"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "25-34",
+          "35-44"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-076-a",
+          "title": "Dinner in 20 minutes",
+          "bidCpc": 1.21
+        },
+        {
+          "id": "ad-076-b",
+          "title": "First delivery free",
+          "bidCpc": 1.03
+        }
+      ]
+    },
+    {
+      "id": "cmp-077",
+      "advertiser": "Orbit Fitness",
+      "name": "Orbit Fitness - fitness #77",
+      "category": "fitness",
+      "dailyBudget": 1000.0,
+      "targeting": {
+        "deviceTypes": [
+          "desktop"
+        ],
+        "countries": [],
+        "ageBuckets": [
+          "35-44",
+          "45-54"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-077-a",
+          "title": "30-day workout plan",
+          "bidCpc": 1.94
+        },
+        {
+          "id": "ad-077-b",
+          "title": "Track every run",
+          "bidCpc": 2.1
+        }
+      ]
+    },
+    {
+      "id": "cmp-078",
+      "advertiser": "Northwind Education",
+      "name": "Northwind Education - education #78",
+      "category": "education",
+      "dailyBudget": 25.0,
+      "targeting": {
+        "deviceTypes": [
+          "tablet",
+          "desktop"
+        ],
+        "countries": [],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-078-a",
+          "title": "Learn a language",
+          "bidCpc": 1.82
+        },
+        {
+          "id": "ad-078-b",
+          "title": "Code in 10 minutes a day",
+          "bidCpc": 2.25
+        }
+      ]
+    },
+    {
+      "id": "cmp-079",
+      "advertiser": "Redwood Entertainment",
+      "name": "Redwood Entertainment - entertainment #79",
+      "category": "entertainment",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [
+          "tablet"
+        ],
+        "countries": [
+          "US",
+          "CA",
+          "DE",
+          "FR",
+          "JP"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-079-a",
+          "title": "Stream the new series",
+          "bidCpc": 2.65
+        },
+        {
+          "id": "ad-079-b",
+          "title": "Live concerts near you",
+          "bidCpc": 1.22
+        }
+      ]
+    },
+    {
+      "id": "cmp-080",
+      "advertiser": "Lumen Auto",
+      "name": "Lumen Auto - auto #80",
+      "category": "auto",
+      "dailyBudget": 250.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "tablet"
+        ],
+        "countries": [],
+        "ageBuckets": [
+          "35-44",
+          "45-54",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-080-a",
+          "title": "Test drive this week",
+          "bidCpc": 2.61
+        },
+        {
+          "id": "ad-080-b",
+          "title": "Compare car insurance",
+          "bidCpc": 2.23
+        }
+      ]
+    },
+    {
+      "id": "cmp-081",
+      "advertiser": "Nimbus Gaming",
+      "name": "Nimbus Gaming - gaming #81",
+      "category": "gaming",
+      "dailyBudget": 25.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "tablet"
+        ],
+        "countries": [
+          "CA",
+          "FR",
+          "BR"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "25-34"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-081-a",
+          "title": "Play free tonight",
+          "bidCpc": 2.5
+        },
+        {
+          "id": "ad-081-b",
+          "title": "New season is live",
+          "bidCpc": 2.83
+        }
+      ]
+    },
+    {
+      "id": "cmp-082",
+      "advertiser": "Northwind Retail",
+      "name": "Northwind Retail - retail #82",
+      "category": "retail",
+      "dailyBudget": 25.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "FR",
+          "JP",
+          "IN",
+          "BR",
+          "AU"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "35-44",
+          "45-54"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-082-a",
+          "title": "Spring sale: 30% off",
+          "bidCpc": 1.05
+        },
+        {
+          "id": "ad-082-b",
+          "title": "Free shipping today",
+          "bidCpc": 1.58
+        }
+      ]
+    },
+    {
+      "id": "cmp-083",
+      "advertiser": "Vertex Finance",
+      "name": "Vertex Finance - finance #83",
+      "category": "finance",
+      "dailyBudget": 1000.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "CA",
+          "JP",
+          "MX"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "25-34",
+          "35-44",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-083-a",
+          "title": "Zero-fee checking",
+          "bidCpc": 2.83
+        },
+        {
+          "id": "ad-083-b",
+          "title": "Invest from $1",
+          "bidCpc": 0.98
+        }
+      ]
+    },
+    {
+      "id": "cmp-084",
+      "advertiser": "Orbit Travel",
+      "name": "Orbit Travel - travel #84",
+      "category": "travel",
+      "dailyBudget": 250.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": [
+          "18-24",
+          "35-44"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-084-a",
+          "title": "Weekend getaways",
+          "bidCpc": 2.91
+        },
+        {
+          "id": "ad-084-b",
+          "title": "Flights from $99",
+          "bidCpc": 2.86
+        }
+      ]
+    },
+    {
+      "id": "cmp-085",
+      "advertiser": "Lumen News",
+      "name": "Lumen News - news #85",
+      "category": "news",
+      "dailyBudget": 50.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "DE",
+          "AU",
+          "MX"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-085-a",
+          "title": "Breaking stories, ad-free",
+          "bidCpc": 2.97
+        },
+        {
+          "id": "ad-085-b",
+          "title": "Your morning briefing",
+          "bidCpc": 2.4
+        }
+      ]
+    },
+    {
+      "id": "cmp-086",
+      "advertiser": "Pixel Food",
+      "name": "Pixel Food - food #86",
+      "category": "food",
+      "dailyBudget": 100.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone"
+        ],
+        "countries": [
+          "US",
+          "CA",
+          "GB"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-086-a",
+          "title": "Dinner in 20 minutes",
+          "bidCpc": 2.41
+        },
+        {
+          "id": "ad-086-b",
+          "title": "First delivery free",
+          "bidCpc": 1.87
+        }
+      ]
+    },
+    {
+      "id": "cmp-087",
+      "advertiser": "Lumen Fitness",
+      "name": "Lumen Fitness - fitness #87",
+      "category": "fitness",
+      "dailyBudget": 100.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "CA",
+          "GB",
+          "DE",
+          "FR",
+          "BR",
+          "MX"
+        ],
+        "ageBuckets": [
+          "25-34",
+          "35-44",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-087-a",
+          "title": "30-day workout plan",
+          "bidCpc": 1.85
+        },
+        {
+          "id": "ad-087-b",
+          "title": "Track every run",
+          "bidCpc": 0.24
+        }
+      ]
+    },
+    {
+      "id": "cmp-088",
+      "advertiser": "Northwind Education",
+      "name": "Northwind Education - education #88",
+      "category": "education",
+      "dailyBudget": 1000.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "desktop"
+        ],
+        "countries": [],
+        "ageBuckets": [
+          "18-24",
+          "25-34",
+          "45-54"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-088-a",
+          "title": "Learn a language",
+          "bidCpc": 2.24
+        },
+        {
+          "id": "ad-088-b",
+          "title": "Code in 10 minutes a day",
+          "bidCpc": 2.74
+        }
+      ]
+    },
+    {
+      "id": "cmp-089",
+      "advertiser": "Harbor Entertainment",
+      "name": "Harbor Entertainment - entertainment #89",
+      "category": "entertainment",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": [
+          "25-34",
+          "35-44",
+          "45-54",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-089-a",
+          "title": "Stream the new series",
+          "bidCpc": 0.41
+        },
+        {
+          "id": "ad-089-b",
+          "title": "Live concerts near you",
+          "bidCpc": 0.43
+        }
+      ]
+    },
+    {
+      "id": "cmp-090",
+      "advertiser": "Harbor Auto",
+      "name": "Harbor Auto - auto #90",
+      "category": "auto",
+      "dailyBudget": 1000.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "CA",
+          "GB",
+          "DE",
+          "IN",
+          "BR",
+          "MX"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "25-34",
+          "45-54"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-090-a",
+          "title": "Test drive this week",
+          "bidCpc": 1.62
+        },
+        {
+          "id": "ad-090-b",
+          "title": "Compare car insurance",
+          "bidCpc": 1.4
+        }
+      ]
+    },
+    {
+      "id": "cmp-091",
+      "advertiser": "Vertex Gaming",
+      "name": "Vertex Gaming - gaming #91",
+      "category": "gaming",
+      "dailyBudget": 50.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone",
+          "desktop"
+        ],
+        "countries": [
+          "CA",
+          "IN"
+        ],
+        "ageBuckets": [
+          "18-24",
+          "25-34",
+          "35-44"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-091-a",
+          "title": "Play free tonight",
+          "bidCpc": 1.08
+        },
+        {
+          "id": "ad-091-b",
+          "title": "New season is live",
+          "bidCpc": 0.91
+        }
+      ]
+    },
+    {
+      "id": "cmp-092",
+      "advertiser": "Redwood Retail",
+      "name": "Redwood Retail - retail #92",
+      "category": "retail",
+      "dailyBudget": 250.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "US",
+          "GB",
+          "FR",
+          "AU",
+          "MX"
+        ],
+        "ageBuckets": [
+          "25-34",
+          "45-54"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-092-a",
+          "title": "Spring sale: 30% off",
+          "bidCpc": 1.77
+        },
+        {
+          "id": "ad-092-b",
+          "title": "Free shipping today",
+          "bidCpc": 2.08
+        }
+      ]
+    },
+    {
+      "id": "cmp-093",
+      "advertiser": "Lumen Finance",
+      "name": "Lumen Finance - finance #93",
+      "category": "finance",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "US",
+          "GB",
+          "DE",
+          "FR",
+          "JP",
+          "IN"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-093-a",
+          "title": "Zero-fee checking",
+          "bidCpc": 2.57
+        },
+        {
+          "id": "ad-093-b",
+          "title": "Invest from $1",
+          "bidCpc": 1.18
+        }
+      ]
+    },
+    {
+      "id": "cmp-094",
+      "advertiser": "Cobalt Travel",
+      "name": "Cobalt Travel - travel #94",
+      "category": "travel",
+      "dailyBudget": 100.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-094-a",
+          "title": "Weekend getaways",
+          "bidCpc": 2.17
+        },
+        {
+          "id": "ad-094-b",
+          "title": "Flights from $99",
+          "bidCpc": 1.07
+        }
+      ]
+    },
+    {
+      "id": "cmp-095",
+      "advertiser": "Nimbus News",
+      "name": "Nimbus News - news #95",
+      "category": "news",
+      "dailyBudget": 25.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "CA",
+          "GB",
+          "JP",
+          "IN",
+          "BR"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-095-a",
+          "title": "Breaking stories, ad-free",
+          "bidCpc": 0.39
+        },
+        {
+          "id": "ad-095-b",
+          "title": "Your morning briefing",
+          "bidCpc": 2.27
+        }
+      ]
+    },
+    {
+      "id": "cmp-096",
+      "advertiser": "Maple Food",
+      "name": "Maple Food - food #96",
+      "category": "food",
+      "dailyBudget": 25.0,
+      "targeting": {
+        "deviceTypes": [
+          "phone"
+        ],
+        "countries": [
+          "CA",
+          "FR"
+        ],
+        "ageBuckets": [
+          "25-34",
+          "45-54",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-096-a",
+          "title": "Dinner in 20 minutes",
+          "bidCpc": 2.38
+        },
+        {
+          "id": "ad-096-b",
+          "title": "First delivery free",
+          "bidCpc": 1.79
+        }
+      ]
+    },
+    {
+      "id": "cmp-097",
+      "advertiser": "Cobalt Fitness",
+      "name": "Cobalt Fitness - fitness #97",
+      "category": "fitness",
+      "dailyBudget": 100.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [],
+        "ageBuckets": [
+          "18-24",
+          "35-44",
+          "55+"
+        ]
+      },
+      "ads": [
+        {
+          "id": "ad-097-a",
+          "title": "30-day workout plan",
+          "bidCpc": 0.8
+        },
+        {
+          "id": "ad-097-b",
+          "title": "Track every run",
+          "bidCpc": 1.63
+        }
+      ]
+    },
+    {
+      "id": "cmp-098",
+      "advertiser": "Lumen Education",
+      "name": "Lumen Education - education #98",
+      "category": "education",
+      "dailyBudget": 25.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "FR",
+          "JP",
+          "MX"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-098-a",
+          "title": "Learn a language",
+          "bidCpc": 1.31
+        },
+        {
+          "id": "ad-098-b",
+          "title": "Code in 10 minutes a day",
+          "bidCpc": 1.88
+        }
+      ]
+    },
+    {
+      "id": "cmp-099",
+      "advertiser": "Juniper Entertainment",
+      "name": "Juniper Entertainment - entertainment #99",
+      "category": "entertainment",
+      "dailyBudget": 250.0,
+      "targeting": {
+        "deviceTypes": [
+          "desktop"
+        ],
+        "countries": [
+          "US",
+          "CA",
+          "DE",
+          "IN"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-099-a",
+          "title": "Stream the new series",
+          "bidCpc": 2.29
+        },
+        {
+          "id": "ad-099-b",
+          "title": "Live concerts near you",
+          "bidCpc": 0.69
+        }
+      ]
+    },
+    {
+      "id": "cmp-100",
+      "advertiser": "Blue Harbor Auto",
+      "name": "Blue Harbor Auto - auto #100",
+      "category": "auto",
+      "dailyBudget": 500.0,
+      "targeting": {
+        "deviceTypes": [],
+        "countries": [
+          "US",
+          "CA",
+          "GB",
+          "IN"
+        ],
+        "ageBuckets": []
+      },
+      "ads": [
+        {
+          "id": "ad-100-a",
+          "title": "Test drive this week",
+          "bidCpc": 2.61
+        },
+        {
+          "id": "ad-100-b",
+          "title": "Compare car insurance",
+          "bidCpc": 1.81
+        }
+      ]
+    }
+  ]
+}

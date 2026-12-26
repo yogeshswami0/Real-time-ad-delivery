@@ -1,0 +1,59 @@
+server:
+  port: 8080
+  tomcat:
+    threads:
+      max: 200
+    accept-count: 1000
+    # Tomcat closes a keep-alive connection after 100 requests by default; reconnecting adds tail latency.
+    max-keep-alive-requests: -1
+  error:
+    include-message: always
+
+spring:
+  application:
+    name: ad-server
+  threads:
+    virtual:
+      enabled: true
+  jackson:
+    default-property-inclusion: non_null
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9094}
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
+      acks: 1
+      compression-type: lz4
+      properties:
+        linger.ms: 5
+        # Never let a Kafka outage stall ad requests for long.
+        max.block.ms: 1000
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      timeout: 500ms
+
+ads:
+  campaigns: classpath:data/campaigns.json
+  model: classpath:model/ctr_model.json
+  # Clicks must arrive within this long after the impression.
+  impression-ttl: 30m
+  impression-cache-size: 1000000
+  topics:
+    impressions: ad-impressions
+    clicks: ad-clicks
+  experiment:
+    id: exp-ranking-v1
+    # Share of users (0-100) assigned to variant B (rank by bid only).
+    variant-b-percent: 50
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+logging:
+  level:
+    org.apache.kafka: WARN
