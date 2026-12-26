@@ -302,6 +302,7 @@ s3://ad-events-archive/raw/{topic}/dt=YYYY-MM-DD/hour=HH/part-{subtask}-{epochMi
 ```text
 realtime-ad-delivery/
 ├── docker-compose.yml               # Full local stack (Kafka, Flink, Redis, LocalStack, ad-server)
+├── start-demo.bat                   # Windows 1-click launcher (starts WSL2 Docker, opens dashboard, keeps alive)
 ├── pom.xml                          # Maven aggregator POM
 ├── ad-server/
 │   ├── Dockerfile                   # Multi-stage Maven build → Temurin 21 JRE (G1GC tuned)
@@ -353,10 +354,28 @@ realtime-ad-delivery/
 - *Windows tip:* If Docker Desktop isn't installed, you can install Docker Engine inside WSL2 (`Ubuntu-24.04` with systemd) and run Compose from `/mnt/<drive>/...`. WSL2 forwards ports `8080` and `8081` to Windows `localhost` automatically.
 
 ### 1. Start the Full Stack
+
+#### Option A — Standard Docker Compose (Linux / macOS / Docker Desktop)
 ```sh
 docker compose up -d --build
 docker compose ps
 ```
+
+#### Option B — Windows 1-Click Launcher (WSL2 Docker Engine, no Docker Desktop)
+Double-click **[`start-demo.bat`](start-demo.bat)** in the project root folder. It will:
+1. Start the Docker Compose stack inside WSL2 (`Ubuntu-24.04`).
+2. Wait until `http://localhost:8080/actuator/health` reports `UP`.
+3. Automatically open the live dashboard (`http://localhost:8080/`) in your browser.
+4. Keep the window open so WSL2 stays awake until you press `Ctrl+C` or close it.
+
+#### Option C — Manual Windows PowerShell (WSL2 Docker Engine)
+Run these two commands and **keep the PowerShell window open** so WSL2 doesn't auto-stop the containers when idle:
+```powershell
+# 1. Start containers and keep this terminal window open so WSL2 stays running
+wsl -d Ubuntu-24.04 -u root -- docker compose -f /mnt/d/tmp/project/realtime-ad-delivery/docker-compose.yml up -d
+wsl -d Ubuntu-24.04 -u root -- sleep infinity
+```
+*(Update the `/mnt/d/...` path if you cloned the repository to a different drive or folder.)*
 
 Open:
 - **Control Center Dashboard:** http://localhost:8080/
