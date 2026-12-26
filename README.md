@@ -13,6 +13,7 @@ An end-to-end, low-latency **real-time ad tech platform** featuring in-process *
 - [System Architecture](#system-architecture)
 - [End-to-End Request & Event Flow](#end-to-end-request--event-flow)
 - [Machine Learning: CTR Prediction Deep Dive](#machine-learning-ctr-prediction-deep-dive)
+  - Full dataset & training guide: [`model-training/MODEL_TRAINING.md`](model-training/MODEL_TRAINING.md)
 - [System Design & Component Internals](#system-design--component-internals)
 - [Key Engineering Trade-offs](#key-engineering-trade-offs)
 - [Data Models (Kafka, Redis, S3)](#data-models-kafka-redis-s3)
@@ -137,6 +138,13 @@ sequenceDiagram
 ---
 
 ## Machine Learning: CTR Prediction Deep Dive
+
+> **Looking for the full dataset, feature, hyperparameter, and training breakdown?**
+> See the dedicated guide: **[`model-training/MODEL_TRAINING.md`](model-training/MODEL_TRAINING.md)**.
+>
+> **Which dataset is used?** No external dataset (no Criteo/Avazu download) — the project uses **two deterministic synthetic datasets** generated inside `model-training/`:
+> 1. **`campaigns.json`** (`generate_campaigns.py --seed 42`): **100 campaigns × 2 ads = 200 ads** (`$0.22–$3.00` CPC bids, `$25–$1,000` daily budgets, total `$33,625/day`).
+> 2. **`model-training/data/click_log.csv`** (`train_ctr_model.py --seed 7`, gitignored): **500,000 simulated impressions** (~2.53% clicked) generated from a hidden ground-truth logistic click model (`HiddenTruth`).
 
 ### 1. Why CTR Prediction Matters
 In **Cost-Per-Click (CPC)** advertising, an advertiser only pays when a user clicks. Ranking strictly by highest bid leaves money on the table when a high-bid ad is irrelevant to the user.
@@ -324,6 +332,7 @@ realtime-ad-delivery/
 │       ├── S3ArchiveSink.java
 │       └── WindowAggregate.java
 ├── model-training/
+│   ├── MODEL_TRAINING.md            # Complete dataset, feature, hyperparameter & training guide
 │   ├── vocab.py
 │   ├── generate_campaigns.py
 │   ├── train_ctr_model.py
